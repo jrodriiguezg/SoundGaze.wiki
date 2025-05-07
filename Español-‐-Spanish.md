@@ -1,4 +1,3 @@
-# Español - Spanish 
 Es un sistema de audio envolvente que posiciona el audio segun donde mire la cabeza del usuario, usando datos de la camara en tiempo real 
  
 ## Track.py
